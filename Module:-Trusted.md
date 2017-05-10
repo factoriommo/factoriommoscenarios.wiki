@@ -1,5 +1,5 @@
 # Module: Trusted
-[trusted.lua](../blob/master/locale/utils/trusted.lua)
+[trusted.lua](../blob/master/trusted.lua)
 ## Function
 This module gives all the players in the trusted table access to additional permissions that are prone to griefing.  Permissions are granted in [permissions.lua](./Module:-Permissions), this module controls membership to the group.  This module also adds commands for adding and removing people from this list during the game.
 
